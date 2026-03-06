@@ -9,10 +9,10 @@ use Filament\Tables\Table;
 use App\Models\SubCategory;
 use Filament\Resources\Resource;
 use Illuminate\Database\Eloquent\Model;
-use Illuminate\Database\Eloquent\Builder;
-use Illuminate\Database\Eloquent\SoftDeletingScope;
+//use Illuminate\Database\Eloquent\Builder;
+//use Illuminate\Database\Eloquent\SoftDeletingScope;
 use App\Filament\Resources\SubCategoryResource\Pages;
-use App\Filament\Resources\SubCategoryResource\RelationManagers;
+//use App\Filament\Resources\SubCategoryResource\RelationManagers;
 
 class SubCategoryResource extends Resource
 {

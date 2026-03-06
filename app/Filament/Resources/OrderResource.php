@@ -9,7 +9,7 @@ use App\Filament\Resources\OrderResource\RelationManagers\OrderDetailRelationMan
 use App\Models\Customer;
 use App\Models\Order;
 use App\Models\Product;
-use Filament\Actions\Action;
+//use Filament\Actions\Action;
 use Filament\Forms;
 use Filament\Forms\Components\Actions\Action as ActionsAction;
 use Filament\Forms\Components\Group;
@@ -27,7 +27,7 @@ use Filament\Tables\Actions\ExportAction;
 use Filament\Tables\Table;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Model;
-use Illuminate\Database\Eloquent\SoftDeletingScope;
+//use Illuminate\Database\Eloquent\SoftDeletingScope;
 
 class OrderResource extends Resource
 {

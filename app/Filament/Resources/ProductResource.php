@@ -14,7 +14,7 @@ use Filament\Tables\Table;
 use App\Models\SubCategory;
 use Filament\Resources\Resource;
 use Filament\Forms\Components\Group;
-use function Laravel\Prompts\select;
+//use function Laravel\Prompts\select;
 use Filament\Forms\Components\Select;
 use Filament\Forms\Components\Toggle;
 use Filament\Forms\Components\Section;
@@ -22,11 +22,11 @@ use Illuminate\Database\Eloquent\Model;
 use Filament\Forms\Components\TextInput;
 use Filament\Tables\Actions\ActionGroup;
 use Filament\Forms\Components\FileUpload;
-use Illuminate\Database\Eloquent\Builder;
+//use Illuminate\Database\Eloquent\Builder;
 use App\Filament\Resources\ProductResource\Pages;
 
-use Illuminate\Database\Eloquent\SoftDeletingScope;
-use App\Filament\Resources\ProductResource\RelationManagers;
+//use Illuminate\Database\Eloquent\SoftDeletingScope;
+//use App\Filament\Resources\ProductResource\RelationManagers;
 
 class ProductResource extends Resource
 {
